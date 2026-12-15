@@ -9,13 +9,22 @@ small{font:12px monospace;text-transform:uppercase;letter-spacing:.1em;color:#bb
 section,footer{border-top:var(--line);padding:56px 0 8vw}h2{font-size:clamp(44px,5vw,88px)}.row{margin-bottom:36px}.grid,.cards{display:grid;grid-template-columns:1fr 1fr;gap:4vw 2.4vw}figure{position:relative;overflow:hidden;border-radius:16px;aspect-ratio:1.6;margin:0 0 18px;background:#14151b}figure img{height:100%;width:100%;object-fit:cover;transition:transform .85s cubic-bezier(.2,.7,.25,1)}figure span{position:absolute;right:18px;top:18px;display:grid;place-items:center;width:50px;height:50px;background:#10121c9c;backdrop-filter:blur(14px);border-radius:50%;font-size:25px;transition:.4s}.cards a:hover img{transform:scale(1.08)}.cards a:hover span{background:var(--ice);color:black;transform:rotate(45deg)}h3{font-size:36px;margin-bottom:8px}article{padding:22px 0;border-bottom:var(--line)}article p{font-size:17px;margin:12px 0 0}article b{font-size:22px;font-weight:500}article i{font-style:normal}#contact{background:radial-gradient(ellipse at bottom right,#343e7859,transparent 65%)}footer{padding:30px 0}.pending{opacity:0;transform:translateY(40px)}.reveal{transition:opacity .8s,transform .8s}
 @media(max-width:760px){header{padding:15px 0}nav{display:none}header b{font-size:27px}main{padding:44px 5%}aside{position:relative;translate:none;width:70%;margin:16px auto;right:auto}h1{font-size:11.5vw;margin:22px 0}main p{max-width:100%;margin-bottom:22px}.cta{font-size:14px;padding:15px 16px}.price{display:inline-block;margin:15px 0 0 10px;font-size:14px}.grid,.cards{grid-template-columns:1fr;gap:32px}.cards a:last-child figure{aspect-ratio:1.6}.row{align-items:start;flex-direction:column;margin-bottom:24px}section{padding:35px 0 56px}h3{font-size:30px}small{font-size:11px}footer{font-size:14px}article b{font-size:19px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px;margin-top:36px}.plans article{border:var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;background:linear-gradient(145deg,#161821,#0c0d13)}.plans article:hover{border-color:var(--ice);transform:translateY(-5px)}.plans b{line-height:1.2;min-height:3.6em}.plans i{font:normal clamp(27px,2.4vw,36px) Arial;color:var(--ice);letter-spacing:-.05em}.plans p{margin-bottom:26px}.plans a{align-self:start;margin-top:auto;padding:14px 18px;font-size:15px}.plans article:nth-child(3n+2){transition-delay:.07s}.plans article:nth-child(3n){transition-delay:.14s}@media(max-width:760px){.plans b{min-height:0;margin-bottom:16px}}</style>
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px;margin-top:36px}.plans article{border:var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;background:linear-gradient(145deg,#161821,#0c0d13)}.plans article:hover{border-color:var(--ice);transform:translateY(-5px)}.plans b{line-height:1.2;min-height:3.6em}.plans i{font:normal clamp(27px,2.4vw,36px) Arial;color:var(--ice);letter-spacing:-.05em}.plans p{margin-bottom:26px}.plans a{align-self:start;margin-top:auto;padding:14px 18px;font-size:15px}.plans article:nth-child(3n+2){transition-delay:.07s}.plans article:nth-child(3n){transition-delay:.14s}@media(max-width:760px){.plans b{min-height:0;margin-bottom:16px}}#work .row{flex-direction:row;align-items:center;flex-wrap:wrap;gap:14px}
+#work .cards{display:flex;gap:2vw;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.cards::-webkit-scrollbar{display:none}
+.cards>a{flex:0 0 49%;flex-basis:calc(50% - 1vw);min-width:0;scroll-snap-align:start}
+.cards>a:focus-visible{outline:2px solid var(--ice);outline-offset:-3px}
+.controls{display:flex;align-items:center;gap:10px}
+.controls button{cursor:pointer;border:1px solid #ffffff50;background:none;color:white;width:48px;height:48px;font:24px Arial;border-radius:50%;transition:.25s}
+.controls button:hover,.controls button:focus-visible{background:var(--ice);color:#07080c}
+#count{margin-right:10px;font:16px monospace;color:var(--ice)}
+@media(max-width:760px){.cards>a{flex-basis:100%}#work h2{font-size:36px}.controls button{width:44px;height:44px}}</style>
 <header><b>SIRIX</b><nav><a href="#design">Дизайн</a><a href="#work">Проекты</a><a href="#about">Обо мне</a><a href="#prices">Цены</a></nav><a class="cta" href="https://t.me/siriksz365">Telegram ↗</a></header>
 <main><small>Открыт для проектов</small><h1><span>Создаю <i>сайты,</i></span><span>которые</span><span>запоминаются.</span></h1>
 <aside aria-hidden="true"><img src="chrome.png" alt="" fetchpriority="high"></aside>
 <p>Занимаюсь дизайном и разработкой сайтов. Оформляю компании в Яндекс Картах и карточки товаров для Wildberries и Ozon.</p>
 <a class="cta" href="#work">Смотреть проекты　↓</a><a class="price" href="#prices">от 3 000 ₽</a></main>
-<section id="work"><div class="row"><h2>Проекты</h2><small>8 интерактивных концептов</small></div><div class="cards"><a href="ink.html"><figure><img src="ink.png" alt="Тату-студия"><span>↗</span></figure><h3>NOIR INK</h3><small>Тату-студия • Выбрать мастера</small></a><a href="poppy.html"><figure><img src="poppy.png" alt="Цветочная мастерская"><span>↗</span></figure><h3>Poppy</h3><small>Цветочная мастерская • Собрать букет</small></a><a href="forma.html"><figure><img src="forma.png" alt="Дизайн интерьеров"><span>↗</span></figure><h3>FORMA</h3><small>Дизайн интерьеров • Посмотреть проекты</small></a>
+<section id="work"><div class="row"><h2>Мои работы</h2><div class="controls"><span id="count" aria-live="polite"></span><button id="prev" aria-label="Предыдущие проекты">←</button><button id="next" aria-label="Следующие проекты">→</button></div></div><div class="cards" role="region" aria-label="Демонстрационные проекты"><a href="ink.html"><figure><img src="ink.png" alt="Тату-студия"><span>↗</span></figure><h3>NOIR INK</h3><small>Тату-студия • Выбрать мастера</small></a><a href="poppy.html"><figure><img src="poppy.png" alt="Цветочная мастерская"><span>↗</span></figure><h3>Poppy</h3><small>Цветочная мастерская • Собрать букет</small></a><a href="forma.html"><figure><img src="forma.png" alt="Дизайн интерьеров"><span>↗</span></figure><h3>FORMA</h3><small>Дизайн интерьеров • Посмотреть проекты</small></a>
 <a href="vortex.html"><figure><img src="car.png" loading="lazy" alt=""><span>↗</span></figure><h3>Vortex</h3><small>Детейлинг • Подбор услуг</small></a>
 <a href="lumi.html"><figure><img src="lumi.png" loading="lazy" alt=""><span>↗</span></figure><h3>Lumière</h3><small>Студия красоты • Подбор образа</small></a>
 <a href="blade.html"><figure><img src="blade.png" loading="lazy" alt=""><span>↗</span></figure><h3>Blade</h3><small>Барбершоп • Демо записи</small></a>
@@ -31,8 +40,25 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 const art=document.querySelector('aside');
 document.querySelector('main').onpointermove=e=>{if(e.pointerType==='mouse')art.style.transform='translateX('+((e.clientX/innerWidth-.5)*36)+'px) rotate('+((e.clientY/innerHeight-.5)*8)+'deg)'};
 const watch=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');watch.unobserve(e.target)}}));
-document.querySelectorAll('.cards a,article,#contact').forEach(el=>{el.classList.add('reveal','pending');watch.observe(el)})}
-</script></html>
+document.querySelectorAll('article,#contact').forEach(el=>{el.classList.add('reveal','pending');watch.observe(el)})}
+const strip=document.querySelector('#work .cards'),projects=[...strip.children],counter=document.querySelector('#count');
+function position(){
+const step=projects[1].offsetLeft-projects[0].offsetLeft;
+const first=Math.round(strip.scrollLeft/step),n=matchMedia('(max-width:760px)').matches?1:2;
+counter.textContent=(first+1)+(n===2?'–'+(first+2):'')+' / '+projects.length;
+return {first,n,step}
+}
+function moveBy(dir){
+const {first,n,step}=position(),last=projects.length-n;
+let target=first+dir*n;
+if(first===last&&dir>0)target=0;
+else if(first===0&&dir<0)target=last;
+strip.scrollTo({left:Math.min(last,Math.max(0,target))*step,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})
+}
+document.querySelector('#prev').onclick=()=>moveBy(-1);
+document.querySelector('#next').onclick=()=>moveBy(1);
+strip.onscroll=position;window.addEventListener('resize',position);position();</script></html>
+
 
 
 
